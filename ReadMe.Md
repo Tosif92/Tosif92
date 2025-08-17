@@ -1,36 +1,58 @@
-Hi there! 👋 I'm Tosif Raja.
+👋 Hi, I’m Tosif Raja
+
 🚀 Aspiring Java Full-Stack Web Developer | 🎓 Lifelong Learner
 
-Welcome to my GitHub profile! Here, I showcase projects, collaborate on interesting ideas, and share my journey in tech.
+Welcome to my GitHub!
+Here, I share my journey in tech, showcase projects, and collaborate on exciting ideas. 🌟
 
 🛠️ Skills & Tools
-Languages
+💻 Languages & Frameworks
+
 Frontend: HTML, CSS, JavaScript
-Backend: Java, Springboot
-Database: MySql
-Tools & Platforms
+
+Backend: Java, Spring Boot
+
+Database: MySQL
+
+⚙️ Tools & Platforms
+
 Git & GitHub
+
 VS Code
+
 Postman (API Testing)
+
 📘 Education
-Computer Science and Engineering Guru Gobind Singh Educational Society's Technical Campus, Bokaro, Jharkhand 2021-2024
+
+🎓 B.Tech – Computer Science & Engineering
+Guru Gobind Singh Educational Society's Technical Campus, Bokaro, Jharkhand
+📅 2021 – 2024
+
 🌟 Projects
-Here are a few of my favorite projects. Check them out below:
 
-Used Car Price Prediction Model
-Predicts vehicle prices based on condition, mileage, and other features using ML algorithms.
+🔹 Used Car Price Prediction Model
+🚗 Predicts vehicle prices based on condition, mileage & other features using ML algorithms.
 
-Portfolio Website
-A personal portfolio to showcase my skills and projects, built with React.js.
+🔹 Portfolio Website
+🌐 A personal portfolio built with React.js to showcase my skills & projects.
 
-🌱 Currently Learning
-Advanced Springboot
-RESTful APIs and GraphQL
-Deployment tools (Docker, AWS, Vercel)
-📫 How to Reach Me
-Email: rajatosif570@gmail.com
-LinkedIn: https://www.linkedin.com/in/tosif-raja161202/
+🌱 Currently Exploring
+
+Advanced Spring Boot
+
+RESTful APIs & GraphQL
+
+Deployment Tools: Docker, AWS, Vercel
+
+📫 Let’s Connect
+
+📧 Email: rajatosif570@gmail.com
+
+💼 LinkedIn: linkedin.com/in/tosif-raja161202
+
 🌐 Fun Fact
-I’m always excited to learn about new technologies and collaborate on innovative projects. Outside of coding, I enjoy [hobby, e.g., gaming, hiking, photography].
 
-⭐️ Feel free to explore my repositories and connect with me for collaborations!
+I’m always curious about new technologies & love collaborating on innovative projects.
+Outside of coding, I enjoy gaming 🎮 | photography 📸 | learning new skills 📘
+
+⭐️ Feel free to explore my repositories & connect with me for collaborations!
